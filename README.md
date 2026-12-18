@@ -1,4 +1,12 @@
-# SeqNet: Learning Descriptors for Sequence-Based Hierarchical Place Recognition
+# graduation_second_point
+
+大论文第二个点 · 视觉与地磁融合室内地点识别
+
+> **毕业设计第二个研究点 · 室内视觉分支**　[中文验收文档与运行命令](./视觉分支验收.md) · [训练和评估](./indoor.py) · [视频特征提取](./indoor_frames.py)
+
+本阶段实现了基于 [SeqNet](https://github.com/oravus/seqNet) 的视觉序列检索、受限 DTW 重排序和供地磁对齐使用的特征导出。测试使用生成视频，真实室内轨迹精度和地磁融合效果待验证。权重与采集数据不随仓库分发。
+
+## SeqNet: Learning Descriptors for Sequence-Based Hierarchical Place Recognition
 
 [[ArXiv+Supplementary](https://arxiv.org/abs/2102.11603)] [[IEEE Xplore RA-L 2021](https://ieeexplore.ieee.org/abstract/document/9382076/)] [[ICRA 2021 YouTube Video](https://www.youtube.com/watch?v=KYw7RhDfxY0)]
 
